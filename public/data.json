@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "image": "https://i.ibb.co.com/rKy4tYvs/Virat.png",
+    "player_type": "Batsman",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium",
+    "rating": 9.5,
+    "price": 2000
+  },
+  {
+    "id": 2,
+    "name": "Babar Azam",
+    "image": "https://i.ibb.co.com/3923LGLq/Babr.png",
+    "player_type": "Batsman",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm off-break",
+    "rating": 9.2,
+    "price": 1800
+  },
+  {
+    "id": 3,
+    "name": "Ben Stokes",
+    "image": "https://i.ibb.co.com/jkDCs454/Ban-Stock.png",
+    "player_type": "Batsman",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium",
+    "rating": 9.3,
+    "price": 1900
+  },
+  {
+    "id": 4,
+    "name": "Stokes Lord",
+    "image": "https://i.ibb.co.com/jkDCs454/Ban-Stock.png",
+    "player_type": "All-Rounder",
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm fast-medium",
+    "rating": 9.1,
+    "price": 1750
+  },
+  {
+    "id": 5,
+    "name": "Shakib Al Hasan",
+    "image": "https://i.ibb.co.com/3923LGLq/Babr.png",
+    "player_type": "All-Rounder",
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm orthodox spin",
+    "rating": 8.9,
+    "price": 1500
+  },
+  {
+    "id": 6,
+    "name": "Jasprit Bumrah",
+    "image": "https://i.ibb.co.com/rKy4tYvs/Virat.png",
+    "player_type": "Bowler",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm fast",
+    "rating": 9.4,
+    "price": 1850
+  },
+  {
+    "id": 7,
+    "name": "Naim Islam",
+    "image": "https://i.ibb.co.com/rKy4tYvs/Virat.png",
+    "player_type": "Bowler",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm fast",
+    "rating": 9.4,
+    "price": 1800
+  }
+]
